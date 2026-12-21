@@ -9,4 +9,4 @@ on:
 
 jobs:
   build:
-    uses: sassman/.github/.github/workflows/build.yml@main
+    uses: lobotomy-labs/.github/.github/workflows/build.yml@main

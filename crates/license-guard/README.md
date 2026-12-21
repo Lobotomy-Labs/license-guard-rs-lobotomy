@@ -6,7 +6,7 @@
 
 Offline license validation using Ed25519 signatures.
 
-Part of the [license-guard](https://github.com/sassman/license-guard-rs) ecosystem.
+Part of the [license-guard](https://github.com/lobotomy-labs/license-guard-rs) ecosystem.
 Licenses are generated with the [`license-forge`](https://crates.io/crates/license-forge) CLI.
 
 ## Installation

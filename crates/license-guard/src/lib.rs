@@ -83,7 +83,7 @@
 //!
 //! Use the [`license-forge`](https://crates.io/crates/license-forge) CLI
 //! to generate Ed25519 keypairs and sign licenses. See the
-//! [integration example](https://github.com/sassman/license-guard-rs/blob/main/crates/license-guard/examples/integration.rs)
+//! [integration example](https://github.com/lobotomy-labs/license-guard-rs/blob/main/crates/license-guard/examples/integration.rs)
 //! for a full walkthrough.
 
 mod error;

@@ -1,7 +1,7 @@
 # license-guard-rs
 
 [![License](https://img.shields.io/crates/l/license-guard.svg)](LICENSE-MIT)
-[![Build](https://github.com/sassman/license-guard-rs/actions/workflows/build.yml/badge.svg)](https://github.com/sassman/license-guard-rs/actions/workflows/build.yml)
+[![Build](https://github.com/lobotomy-labs/license-guard-rs/actions/workflows/build.yml/badge.svg)](https://github.com/lobotomy-labs/license-guard-rs/actions/workflows/build.yml)
 
 Offline software license validation using Ed25519 signatures.
 
